@@ -1,0 +1,116 @@
+{
+	"type" : "FeatureCollection",
+	"name" : "hju_k34_markers.json",
+	"features" : [
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 7.2567452168, 60.4435893414, 941.6460807438 ]
+			},
+			"properties" : {
+				"dist_akk" : "3"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 7.2394965558, 60.4644400751, 1195.4837862569 ]
+			},
+			"properties" : {
+				"dist_akk" : "6"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 7.2427049897, 60.4887385859, 985.6842060911 ]
+			},
+			"properties" : {
+				"dist_akk" : "9"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 7.2656122501, 60.5045804672, 1071.6410643502 ]
+			},
+			"properties" : {
+				"dist_akk" : "12"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 7.3003551802, 60.5195011183, 1244.8250397311 ]
+			},
+			"properties" : {
+				"dist_akk" : "15"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 7.3295012599, 60.5062340927, 1256.0113048211 ]
+			},
+			"properties" : {
+				"dist_akk" : "18"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 7.3584825581, 60.4866407802, 1110.5676994261 ]
+			},
+			"properties" : {
+				"dist_akk" : "21"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 7.3698084741, 60.4629633657, 1117.8631625619 ]
+			},
+			"properties" : {
+				"dist_akk" : "24"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 7.370719865, 60.4416351342, 1069.3114652615 ]
+			},
+			"properties" : {
+				"dist_akk" : "27"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 7.3264234308, 60.4387829552, 1102.0748746831 ]
+			},
+			"properties" : {
+				"dist_akk" : "30"
+			}
+		},
+		{
+			"type" : "Feature",
+			"geometry" : {
+				"type" : "Point",
+				"coordinates" : [ 7.280910188, 60.434877148, 824.6564802594 ]
+			},
+			"properties" : {
+				"dist_akk" : "33"
+			}
+		}
+	]
+}
